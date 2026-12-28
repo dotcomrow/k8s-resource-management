@@ -12,3 +12,9 @@ runs early in cluster build.
 
 This repo now mainly holds optional add-ons (for example `base/vpa-exporter` and
 `base/vault-policy`) and any remaining standalone policies.
+
+## License
+
+Original work in this repository is licensed under the
+[GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+Third-party materials and files with separate license notices retain their own terms.
